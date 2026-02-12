@@ -1,0 +1,339 @@
+{
+  "category": "CONSPIRACY_THEORY/URBAN_LEGEND",
+
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-01-14",
+    "repository": "https://github.com/wyrdness/philadelphia-experiment",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
+    }
+  },
+
+  "phenomenon": {
+    "id": "philadelphia-experiment",
+    "name": "Philadelphia Experiment",
+    "aliases": [
+      {
+        "name": "Project Rainbow",
+        "description": "Alleged military code name"
+      },
+      {
+        "name": "USS Eldridge Experiment",
+        "description": "Named after the ship allegedly used"
+      }
+    ],
+    "category": "CONSPIRACY_THEORY/URBAN_LEGEND",
+    "subcategory": "Military Experiment",
+    "tags": [
+      "conspiracy",
+      "urban-legend",
+      "military",
+      "teleportation",
+      "invisibility",
+      "navy",
+      "1943",
+      "hoax",
+      "debunked"
+    ],
+    "status": "debunked",
+    "description": {
+      "summary": "An alleged U.S. Navy experiment in 1943 that rendered the USS Eldridge invisible and teleported it from Philadelphia to Norfolk. The ship allegedly reappeared with crew members fused to the hull and suffering severe psychological damage. Thoroughly debunked as a hoax originating from a single unreliable source.",
+      "full": "The Philadelphia Experiment is an alleged military experiment conducted by the U.S. Navy on October 28, 1943, at the Philadelphia Naval Shipyard. According to the story, the destroyer escort USS Eldridge was subjected to an experimental invisibility field based on Einstein's Unified Field Theory. The ship allegedly became invisible, teleported to Norfolk, Virginia, then reappeared in Philadelphia with horrific results: crew members fused to the ship's structure, others driven insane, some disappeared entirely. The entire story originated from letters written by Carlos Allende (Carl Allen) in 1956 to ufologist Morris K. Jessup. The Navy has consistently denied the experiment, ship logs contradict the claims, and no credible evidence has ever emerged. The story is considered a classic hoax and urban legend."
+    },
+    "etymology": {
+      "origin": "Named after Philadelphia Naval Shipyard where the experiment allegedly took place",
+      "meaning": "Location of alleged experiment",
+      "first_use": "1956 (Allende letters)"
+    }
+  },
+
+  "classification": {
+    "taxonomy": {
+      "category": "CONSPIRACY_THEORY/URBAN_LEGEND",
+      "type": "Military Experiment Hoax",
+      "subtype": "Science Fiction Narrative",
+      "variant": "Single-Source Fabrication"
+    },
+    "related_phenomena": [
+      {
+        "id": "montauk-project",
+        "name": "Montauk Project",
+        "relationship": "related",
+        "description": "Similar alleged time/teleportation experiments, inspired by Philadelphia Experiment"
+      },
+      {
+        "id": "area-51",
+        "name": "Area 51",
+        "relationship": "thematic",
+        "description": "Government secret experiments conspiracy theme"
+      }
+    ]
+  },
+
+  "characteristics": {
+    "alleged_event": {
+      "date": "1943-10-28",
+      "location": "Philadelphia Naval Shipyard, Pennsylvania",
+      "ship": "USS Eldridge (DE-173)",
+      "destination": "Norfolk, Virginia (alleged teleportation)",
+      "code_name": "Project Rainbow (alleged)"
+    },
+    "alleged_effects": [
+      {
+        "effect": "Invisibility",
+        "description": "Ship allegedly became invisible to human eye and radar",
+        "claimed_duration": "Several minutes"
+      },
+      {
+        "effect": "Teleportation",
+        "description": "Ship allegedly disappeared from Philadelphia, appeared in Norfolk, then returned",
+        "claimed_distance": "~200 miles"
+      },
+      {
+        "effect": "Crew fusion",
+        "description": "Crew members allegedly fused into ship's metal structure",
+        "credibility": "none"
+      },
+      {
+        "effect": "Psychological damage",
+        "description": "Survivors allegedly suffered severe mental trauma, insanity",
+        "credibility": "none"
+      },
+      {
+        "effect": "Disappearances",
+        "description": "Some crew allegedly vanished completely",
+        "credibility": "none"
+      },
+      {
+        "effect": "Time displacement",
+        "description": "Later versions claim time travel elements",
+        "credibility": "none"
+      }
+    ],
+    "alleged_science": {
+      "theory": "Einstein's Unified Field Theory",
+      "method": "Electromagnetic field generation to bend light around ship",
+      "reality": "Unified Field Theory was never completed by Einstein; proposed mechanism violates known physics"
+    }
+  },
+
+  "origin": {
+    "source": "Carlos Miguel Allende (also Carl Meredith Allen)",
+    "source_credibility": "None - proven unreliable",
+    "initial_letters": {
+      "date": "1956",
+      "recipient": "Morris K. Jessup (ufologist)",
+      "content": "Allende claimed to have witnessed the experiment from aboard SS Andrew Furuseth",
+      "style": "Rambling, inconsistent, poor grammar, wild claims"
+    },
+    "annotated_book": {
+      "date": "1957-1958",
+      "description": "Anonymous annotated copy of Jessup's book sent to Office of Naval Research",
+      "later_revealed": "Annotations by Allende and associates",
+      "navy_interest": "Minimal - ONR officers found it curious but not credible"
+    }
+  },
+
+  "timeline": [
+    {
+      "date": "1943-10-28",
+      "event": "Alleged experiment date",
+      "reality": "USS Eldridge was in New York, not Philadelphia, per ship logs"
+    },
+    {
+      "date": "1956-01-13",
+      "event": "First Allende letter to Jessup",
+      "significance": "Origin of the story"
+    },
+    {
+      "date": "1956",
+      "event": "Follow-up Allende letters",
+      "description": "Allende sends additional letters with more details and contradictions"
+    },
+    {
+      "date": "1957-1958",
+      "event": "Annotated book received by ONR",
+      "description": "Jessup's book with marginal notes sent to Office of Naval Research"
+    },
+    {
+      "date": "1959-04-20",
+      "event": "Morris K. Jessup dies",
+      "description": "Ruled suicide, later conspiracy theories emerged"
+    },
+    {
+      "date": "1969",
+      "event": "Allende confesses fabrication",
+      "description": "Allende admits to hoaxing the story to researchers",
+      "notes": "Later recanted confession"
+    },
+    {
+      "date": "1979",
+      "event": "Berlitz & Moore book published",
+      "description": "The Philadelphia Experiment: Project Invisibility brings story to mainstream",
+      "significance": "Popularized the legend despite lack of evidence"
+    },
+    {
+      "date": "1984",
+      "event": "Film release",
+      "description": "The Philadelphia Experiment film popularizes story further"
+    }
+  ],
+
+  "evidence_against": {
+    "ship_logs": {
+      "description": "USS Eldridge deck logs and war diary show ship was in New York on October 28, 1943",
+      "source": "National Archives",
+      "conclusiveness": "definitive"
+    },
+    "crew_testimonies": {
+      "description": "Living crew members deny any such experiment occurred",
+      "source": "Multiple crew interviews",
+      "conclusiveness": "strong"
+    },
+    "navy_denial": {
+      "description": "U.S. Navy has consistently and completely denied the experiment",
+      "source": "Official Navy statements",
+      "notes": "Navy rarely issues such categorical denials"
+    },
+    "allende_unreliability": {
+      "description": "Carlos Allende demonstrated history of fabrication, mental instability, admitted hoax",
+      "credibility": "none"
+    },
+    "scientific_impossibility": {
+      "description": "Proposed mechanism violates fundamental physics; Unified Field Theory was never completed",
+      "expert_consensus": "impossible with any known or theoretical physics"
+    },
+    "no_corroboration": {
+      "description": "No witnesses besides Allende; no crew members, no documentation, no physical evidence",
+      "significance": "extraordinary claims with zero supporting evidence"
+    }
+  },
+
+  "theories": {
+    "hoax": [
+      {
+        "name": "Allende fabrication",
+        "description": "Carlos Allende invented the entire story, possibly influenced by science fiction",
+        "evidence": ["Allende's 1969 confession", "No corroborating evidence", "Ship logs contradict", "Allende's unreliability"],
+        "status": "accepted explanation"
+      }
+    ],
+    "believer": [
+      {
+        "name": "Government cover-up",
+        "description": "Experiment occurred, all records destroyed/classified, witnesses silenced",
+        "evidence_cited": ["Navy denials", "Classified programs exist"],
+        "problems": ["Ship logs would need to be forged", "Impossible to silence all witnesses", "Scientific impossibility"]
+      }
+    ],
+    "partial_truth": [
+      {
+        "name": "Degaussing experiment",
+        "description": "Real degaussing experiments (magnetic mine protection) exaggerated into invisibility story",
+        "plausibility": "possible inspiration",
+        "notes": "Degaussing was real and used on ships, but only affects magnetic detection, not visibility"
+      }
+    ]
+  },
+
+  "cultural_impact": {
+    "literature": [
+      "Berlitz, C. & Moore, W.L. (1979). The Philadelphia Experiment: Project Invisibility",
+      "Jessup, M.K. (1955). The Case for the UFO (annotated version)",
+      "Various conspiracy theory books"
+    ],
+    "film_tv": [
+      {
+        "title": "The Philadelphia Experiment",
+        "year": 1984,
+        "type": "Film",
+        "description": "Fictionalized account, added time travel elements"
+      },
+      {
+        "title": "Philadelphia Experiment II",
+        "year": 1993,
+        "type": "Film",
+        "description": "Sequel with Nazi experiments"
+      },
+      {
+        "title": "The Philadelphia Experiment",
+        "year": 2012,
+        "type": "TV Film",
+        "description": "Syfy Channel remake"
+      }
+    ],
+    "influence": "Template for secret government experiment conspiracy theories; inspired Montauk Project legend",
+    "conspiracy_culture": "Staple of conspiracy theory genre despite thorough debunking"
+  },
+
+  "debunking": {
+    "primary_evidence": [
+      "USS Eldridge deck logs (National Archives) - ship in New York, not Philadelphia",
+      "Complete absence of corroborating witnesses",
+      "Carlos Allende's 1969 confession to hoax",
+      "Living crew members' denials",
+      "Scientific impossibility"
+    ],
+    "expert_consensus": "Complete fabrication with no basis in reality",
+    "status": "Thoroughly debunked",
+    "why_persists": "Compelling narrative, distrust of government, popular culture reinforcement"
+  },
+
+  "navy_response": {
+    "official_position": "The experiment never occurred",
+    "statements": [
+      {
+        "date": "Various",
+        "content": "Navy categorically denies the Philadelphia Experiment ever took place",
+        "source": "Office of Naval Research, Naval Historical Center"
+      }
+    ],
+    "evidence_provided": "Ship logs showing USS Eldridge's actual location and activities"
+  },
+
+  "status": {
+    "credibility": "None - thoroughly debunked hoax",
+    "evidence": "No credible evidence exists",
+    "origin": "Single unreliable source (Carlos Allende)",
+    "scientific_plausibility": "Violates known physics",
+    "current_belief": "Persists in conspiracy theory circles despite debunking"
+  },
+
+  "sources": [
+    {
+      "id": "berlitz-moore-1979",
+      "type": "book",
+      "title": "The Philadelphia Experiment: Project Invisibility",
+      "authors": ["Charles Berlitz", "William L. Moore"],
+      "publication": "Grosset & Dunlap",
+      "date": "1979",
+      "isbn": "978-0448217635",
+      "note": "Popularized the legend"
+    },
+    {
+      "id": "goerman-1980",
+      "type": "article",
+      "title": "Alias Carlos Allende: The Mystery Man Behind the Philadelphia Experiment",
+      "authors": ["Robert A. Goerman"],
+      "publication": "Fate Magazine",
+      "date": "1980-10"
+    },
+    {
+      "id": "navy-response",
+      "type": "official_statement",
+      "title": "Office of Naval Research - Philadelphia Experiment FAQ",
+      "source": "U.S. Navy",
+      "url": "Historical Navy statements"
+    }
+  ]
+}
