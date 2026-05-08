@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/philadelphia-experiment",
     "maintainers": [
       {
@@ -19,77 +19,149 @@
   "phenomenon": {
     "id": "philadelphia-experiment",
     "name": "Philadelphia Experiment",
-    "aliases": [],
-    "category": "|_CONSPIRACY_THEORY_/_URBAN_LEGEND_|",
-    "subcategory": "| Notes |",
-    "tags": [
-      "folklore",
-      "mythology"
+    "aliases": [
+      { "name": "Project Rainbow", "region": "United States", "meaning": "Name used in conspiracy literature for the alleged experiment" },
+      { "name": "USS Eldridge invisibility experiment", "region": "United States" }
     ],
-    "status": "documented",
+    "category": "CONSPIRACY_THEORY",
+    "subcategory": "Alleged military experiment / hoax",
+    "tags": [
+      "us-navy",
+      "wwii",
+      "1943",
+      "uss-eldridge",
+      "invisibility",
+      "teleportation",
+      "hoax",
+      "conspiracy",
+      "carl-allen",
+      "morris-jessup"
+    ],
+    "status": "debunked",
     "description": {
-      "summary": "The Philadelphia Experiment is an alleged U.",
-      "full": "The Philadelphia Experiment is an alleged U.S. Navy experiment conducted on October 28, 1943, at the Philadelphia Naval Shipyard. According to the story, the destroyer escort USS Eldridge was subjected to an experimental invisibility field based on Einstein's Unified Field Theory. The ship allegedly:"
+      "summary": "An alleged 1943 U.S. Navy experiment said to have rendered the destroyer escort USS Eldridge invisible — and briefly teleported it from Philadelphia to Norfolk — based on Einstein's unified field theory. The story is widely regarded as a hoax originating with letters by Carl M. Allen in 1955–56.",
+      "full": "The Philadelphia Experiment is an alleged event said to have occurred at the Philadelphia Naval Shipyard on or around 28 October 1943, in which the U.S. Navy applied an experimental electromagnetic field to the destroyer escort USS Eldridge (DE-173), causing it to become first invisible, then to teleport to Norfolk, Virginia (over 200 miles away), and back, with severe physical and psychological effects on the crew. The story originated in letters sent in 1955–1956 by a merchant mariner named Carl M. Allen (using the pseudonym 'Carlos Miguel Allende') to UFO author Morris K. Jessup, and in heavily annotated copies of Jessup's book 'The Case for the UFO' that were circulated to the U.S. Office of Naval Research. The U.S. Navy and historians have documented numerous fatal problems with the account: USS Eldridge was not commissioned until 27 August 1943; her deck log and war diary show she was not in Philadelphia between August and December 1943; the master of SS Andrew Furuseth (the ship from which Allen claimed to have observed the event) categorically denied any unusual occurrence; and the Office of Naval Research itself was not established until 1946. Allen is reported to have admitted he wrote the annotations 'to scare the hell out of Jessup'. The story was popularized by William Moore and Charles Berlitz's 1979 book 'The Philadelphia Experiment: Project Invisibility' and the 1984 film of the same name, and has become a foundational text of post-WWII secret-experiment conspiracy theory."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Named for the alleged location at the Philadelphia Naval Shipyard, Pennsylvania.",
+      "meaning": "'The Philadelphia Experiment' as a name was popularized by William Moore and Charles Berlitz in their 1979 book.",
+      "first_use": "The story dates to Carl Allen's 1955–56 letters; the title 'The Philadelphia Experiment' was fixed in the public imagination by the 1979 Moore & Berlitz book."
     }
   },
   "classification": {
     "taxonomy": {
-      "category": "|_CONSPIRACY_THEORY_/_URBAN_LEGEND_|",
-      "type": "| Notes |",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "category": "CONSPIRACY_THEORY",
+      "type": "Alleged secret military experiment",
+      "subtype": "Invisibility / teleportation hoax",
+      "variant": "WWII U.S. Navy"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "montauk-project", "name": "Montauk Project", "relationship": "related", "description": "Later conspiracy theory presented as a continuation of the Philadelphia Experiment" },
+      { "id": "bermuda-triangle", "name": "Bermuda Triangle", "relationship": "related", "description": "Frequently linked in conspiracy literature, including in Berlitz's writing" },
+      { "id": "tesla-experiments", "name": "Tesla 'death ray' / unified field theory legends", "relationship": "related", "description": "Often invoked as the supposed scientific basis for the experiment" }
+    ]
   },
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "features": [
+        { "feature": "Generates an electromagnetic 'invisibility' field", "description": "Alleged to render the ship invisible to radar and the human eye", "frequency": "always" },
+        { "feature": "Teleportation effect", "description": "In later retellings, the ship is said to have disappeared from Philadelphia and reappeared in Norfolk, Virginia", "frequency": "common" },
+        { "feature": "Crew injury / fusion", "description": "Conspiracy retellings claim crew were left insane, set on fire, or fused into the ship's deck — none of these claims are supported by Navy records", "frequency": "occasional" }
+      ],
+      "morphology": "Alleged effect is on the destroyer escort USS Eldridge (DE-173); not a creature."
     },
     "abilities": [],
     "behavior": {
       "activity_period": "unknown",
       "disposition": "unknown",
-      "habitat_preference": []
+      "social_structure": "unknown"
     }
   },
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "The alleged event is associated with two real U.S. locations — the Philadelphia Naval Shipyard, Pennsylvania, and Norfolk, Virginia — but the story has no verified geographic occurrence.",
+      "continents": ["North America"],
+      "countries": ["United States"],
+      "regions": ["Pennsylvania", "Virginia"]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Philadelphia Naval Shipyard",
+        "location": {
+          "description": "Former U.S. Navy shipyard in South Philadelphia, alleged site of the experiment",
+          "country": "United States",
+          "region": "Pennsylvania",
+          "coordinates": { "latitude": 39.8867, "longitude": -75.1819 }
+        },
+        "peak_period": "1943 (alleged)",
+        "notes": "Navy records show USS Eldridge was not present here on the alleged dates."
+      },
+      {
+        "name": "Norfolk Naval Base",
+        "location": {
+          "description": "Naval base from which the ship allegedly reappeared",
+          "country": "United States",
+          "region": "Virginia",
+          "coordinates": { "latitude": 36.9467, "longitude": -76.3289 }
+        },
+        "peak_period": "1943 (alleged)",
+        "notes": "Master of SS Andrew Furuseth denied any anomalous event was observed here."
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
-        "circa": true,
-        "source": "Traditional folklore"
+        "date": "1955",
+        "circa": false,
+        "source": "Carl M. Allen's annotated copies of Morris K. Jessup's 'The Case for the UFO' sent to the Office of Naval Research"
       }
     }
   },
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Post-WWII U.S. anxieties about secret weapons research, fused with the early UFO subculture and rumors that Albert Einstein's unified field theory had military applications.",
+      "earliest_accounts": "Letters from Carl M. Allen ('Carlos Miguel Allende') to Morris K. Jessup, beginning in January 1956; an annotated copy of Jessup's 1955 book 'The Case for the UFO' was mailed to the Office of Naval Research.",
+      "folklore_connections": "Forms part of a wider 20th-century mythos of secret government experiments (MK-Ultra–style, Montauk, Roswell), and is closely tied to the Bermuda Triangle subgenre via Charles Berlitz."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1943-08-27", "event": "USS Eldridge (DE-173) commissioned", "significance": "Pre-dates by ~two months the alleged experiment date; her deck log and war diary establish her actual whereabouts", "source": "Naval History and Heritage Command" },
+      { "date": "1943-10-28", "event": "Date later assigned by conspiracy literature for the alleged invisibility test", "significance": "No supporting record exists in Eldridge's deck log or war diary", "source": "Naval History and Heritage Command" },
+      { "date": "1955", "event": "Morris K. Jessup publishes 'The Case for the UFO'", "significance": "The book that Allen would annotate as the seed of the conspiracy", "source": "Bibliographic record" },
+      { "date": "1956-01", "event": "Carl M. Allen begins writing to Morris K. Jessup as 'Carlos Miguel Allende'", "significance": "Origin of the Philadelphia Experiment narrative", "source": "Wikipedia, 'Philadelphia Experiment'" },
+      { "date": "1959-04-20", "event": "Death of Morris K. Jessup, ruled suicide", "significance": "Conspiracy literature later treats this as a suspicious event tied to the experiment", "source": "Wikipedia, 'Morris K. Jessup'" },
+      { "date": "1969", "event": "APRO Bulletin reports Allen's claim that he wrote the annotations 'to scare the hell out of Jessup'", "significance": "Documented self-retraction by the originator of the story", "source": "APRO Bulletin (1969)" },
+      { "date": "1979", "event": "Publication of 'The Philadelphia Experiment: Project Invisibility' by William Moore and Charles Berlitz", "significance": "Book that fixed the modern form of the legend", "source": "Berlitz, C. & Moore, W. (1979)" },
+      { "date": "1984-08-03", "event": "Release of the film 'The Philadelphia Experiment' (dir. Stewart Raffill)", "significance": "Cements the legend in popular culture", "source": "Theatrical release records" },
+      { "date": "1996-09", "event": "Office of Naval Research statement: 'ONR has never conducted investigations on radar invisibility, either in 1943 or at any other time'", "significance": "Formal U.S. Navy denial; notes ONR was not established until 1946", "source": "U.S. Naval History and Heritage Command online reading room" }
+    ],
+    "modern_era": "The Philadelphia Experiment remains a touchstone of American conspiracy culture, regularly reworked in film, fiction, and on the Internet, and chained into other legends — most notably the Montauk Project — despite the original story being effectively retracted by its author and contradicted by the U.S. Navy's surviving records on USS Eldridge."
   },
   "sightings": {
     "statistics": {
-      "total_documented": 0,
+      "total_documented": 1,
       "verified": 0,
       "disputed": 0,
-      "debunked": 0
+      "debunked": 1,
+      "date_range": { "earliest": "1943", "latest": "1943" }
     },
-    "notable": [],
+    "notable": [
+      {
+        "id": "philadelphia-experiment-event-1943",
+        "name": "Alleged Philadelphia Experiment",
+        "date": { "value": "1943-10-28", "precision": "approximate" },
+        "location": {
+          "description": "Philadelphia Naval Shipyard, alleged site",
+          "country": "United States",
+          "region": "Pennsylvania",
+          "coordinates": { "latitude": 39.8867, "longitude": -75.1819, "precision": "approximate" }
+        },
+        "witnesses": { "count": 1, "types": ["Carl M. Allen (claimed observer aboard SS Andrew Furuseth)"], "credibility_factors": ["Sole originator", "Later said his annotations were intended to frighten Jessup"] },
+        "description": "According to Allen's letters, the destroyer escort USS Eldridge was made invisible by an experimental electromagnetic field, briefly teleported to Norfolk, Virginia, then returned to Philadelphia, with the crew suffering severe injuries.",
+        "evidence": ["Allen's annotated copy of Jessup's 'The Case for the UFO'", "Letters from Allen to Jessup (1956)"],
+        "credibility": { "rating": "low", "factors": ["Eldridge's deck log places her elsewhere", "ONR not established until 1946", "Master of SS Andrew Furuseth denied any anomalous event", "Allen reported to have admitted he wrote the annotations to scare Jessup"], "notes": "Rated as a hoax by both U.S. Navy historians and most independent researchers." },
+        "sources": ["Wikipedia, 'Philadelphia Experiment'", "Naval History and Heritage Command"],
+        "featured": true
+      }
+    ],
     "database_path": "./sightings/"
   },
   "evidence": {
@@ -97,30 +169,151 @@
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "philadelphia-experiment-evidence-allende-letters",
+        "type": "letters",
+        "name": "Allende / Allen letters to Morris K. Jessup",
+        "date": "1956",
+        "description": "Series of letters from Carl M. Allen (writing as Carlos Miguel Allende) to Morris K. Jessup, plus heavily annotated copies of Jessup's book 'The Case for the UFO'.",
+        "status": "debunked",
+        "analysis": "Considered the sole primary 'source' of the Philadelphia Experiment story. Allen is reported in the 1969 APRO Bulletin to have said he produced the annotations 'to scare the hell out of Jessup'.",
+        "source": "Wikipedia, 'Philadelphia Experiment'"
+      },
+      {
+        "id": "philadelphia-experiment-evidence-eldridge-log",
+        "type": "naval record",
+        "name": "USS Eldridge deck log and war diary",
+        "description": "Official deck log and war diary of USS Eldridge for 1943, held by U.S. Navy archives.",
+        "status": "verified",
+        "analysis": "Show that Eldridge was not in Philadelphia between August and December 1943, contradicting the alleged experiment timeline.",
+        "source": "Naval History and Heritage Command"
+      },
+      {
+        "id": "philadelphia-experiment-evidence-onr-statement",
+        "type": "official statement",
+        "name": "Office of Naval Research statement on the Philadelphia Experiment",
+        "date": "1996-09",
+        "description": "ONR's standing statement that it 'has never conducted investigations on radar invisibility, either in 1943 or at any other time' and that ONR did not exist until 1946.",
+        "status": "verified",
+        "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/philadelphia-experiment.html",
+        "source": "Naval History and Heritage Command"
+      }
+    ]
   },
   "theories": {
-    "paranormal": [],
+    "paranormal": [
+      {
+        "name": "Suppressed unified field experiment",
+        "description": "The classic conspiracy claim: the U.S. Navy conducted a real test based on Einstein's unified field theory, achieved invisibility and accidental teleportation, suffered severe crew casualties, and has covered it up ever since.",
+        "proponents": ["Carl M. Allen ('Carlos Miguel Allende')", "Morris K. Jessup (in his later writings)", "William L. Moore", "Charles Berlitz", "Al Bielek (later Montauk-Project popularizer)"],
+        "evidence_cited": ["Allen's annotated copy of 'The Case for the UFO'", "Allen's letters to Jessup", "Subsequent witness claims (Bielek, Cameron, etc.) that emerged decades later"]
+      },
+      {
+        "name": "Continuation as the Montauk Project",
+        "description": "Later conspiracy literature claims the 1943 experiment was the prototype for ongoing time-travel and mind-control research at Camp Hero, Montauk, Long Island, into the 1980s.",
+        "proponents": ["Preston Nichols", "Peter Moon", "Al Bielek"],
+        "evidence_cited": ["Self-published Montauk Project books from the 1990s onward"]
+      }
+    ],
     "scientific": [],
-    "skeptical": []
+    "skeptical": [
+      {
+        "name": "Hoax originating with Carl M. Allen",
+        "description": "The story is fundamentally an invention by Allen designed to frighten Morris K. Jessup, amplified by later authors. Allen is reported to have admitted as much in the late 1960s.",
+        "proponents": ["U.S. Navy historians", "Skeptical investigators"],
+        "evidence_cited": ["1969 APRO Bulletin reporting Allen's admission", "Eldridge's documented absence from Philadelphia in late 1943", "ONR's non-existence in 1943"]
+      },
+      {
+        "name": "Documentary contradiction",
+        "description": "Surviving primary records — Eldridge's deck log and war diary, the Andrew Furuseth master's account, ONR's institutional history — directly contradict every load-bearing detail of the story.",
+        "proponents": ["Naval History and Heritage Command", "Jacques Vallée (in 'Anatomy of a Hoax')"],
+        "evidence_cited": ["Eldridge logs", "ONR statement", "Andrew Furuseth crew testimony"]
+      }
+    ]
   },
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Post-WWII U.S. secret-experiment conspiracy tradition"
+      ],
+      "stories": [
+        "The 'invisible warship' as told in pulp UFO and conspiracy literature",
+        "The chained 'Montauk Project' continuation story"
+      ],
+      "beliefs": "Persistent belief in U.S. circles that the Navy successfully conducted invisibility/teleportation experiments and has classified the results."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
+      "literature": [
+        "The Case for the UFO — Morris K. Jessup (1955)",
+        "The Philadelphia Experiment: Project Invisibility — William L. Moore & Charles Berlitz (1979)",
+        "Anatomy of a Hoax — Jacques Vallée"
+      ],
+      "film_tv": [
+        "The Philadelphia Experiment (1984, dir. Stewart Raffill)",
+        "Philadelphia Experiment II (1993)",
+        "The Philadelphia Experiment (Syfy / Anchor Bay, 2012 TV remake)"
+      ],
       "games": [],
-      "other": []
+      "other": [
+        "Recurring reference point in Coast to Coast AM, conspiracy podcasts, and online communities"
+      ]
     }
   },
   "research": {
-    "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "researchers": [
+      { "name": "Morris K. Jessup", "affiliation": "Independent UFO author", "contribution": "Original recipient of Allen's letters; popularized the story before his 1959 death", "period": "1955–1959" },
+      { "name": "William L. Moore", "affiliation": "Independent UFO author", "contribution": "Co-author of the 1979 book that fixed the modern form of the legend", "period": "1970s–1980s" },
+      { "name": "Charles Berlitz", "affiliation": "Independent author", "contribution": "Co-author with Moore; tied the story into the Bermuda Triangle subgenre", "period": "1970s–1980s" },
+      { "name": "Jacques Vallée", "affiliation": "Independent UFO researcher", "contribution": "Author of 'Anatomy of a Hoax', a critical investigation of the Philadelphia Experiment story", "period": "1990s" }
+    ],
+    "organizations": [
+      { "name": "Office of Naval Research (ONR)", "url": "https://www.nre.navy.mil", "focus": "Issued the standing official denial of the Philadelphia Experiment" },
+      { "name": "Naval History and Heritage Command", "url": "https://www.history.navy.mil", "focus": "Publishes the Navy's documentary record on USS Eldridge and the alleged experiment" }
+    ],
+    "ongoing_studies": "No active scientific research; the story is studied as a case in folkloristics and conspiracy-theory scholarship."
   },
-  "sources": []
+  "sources": [
+    {
+      "id": "wikipedia-philadelphia-experiment",
+      "type": "website",
+      "title": "Philadelphia Experiment",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Experiment",
+      "accessed": "2026-05-07"
+    },
+    {
+      "id": "wikipedia-uss-eldridge",
+      "type": "website",
+      "title": "USS Eldridge (DE-173)",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USS_Eldridge",
+      "accessed": "2026-05-07"
+    },
+    {
+      "id": "navy-philadelphia-experiment",
+      "type": "archive",
+      "title": "The 'Philadelphia Experiment'",
+      "publication": "Naval History and Heritage Command",
+      "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/p/philadelphia-experiment.html",
+      "accessed": "2026-05-07"
+    },
+    {
+      "id": "berlitz-moore-1979",
+      "type": "book",
+      "title": "The Philadelphia Experiment: Project Invisibility",
+      "authors": ["William L. Moore", "Charles Berlitz"],
+      "publication": "Grosset & Dunlap",
+      "date": "1979"
+    },
+    {
+      "id": "jessup-1955",
+      "type": "book",
+      "title": "The Case for the UFO",
+      "authors": ["Morris K. Jessup"],
+      "publication": "Citadel Press",
+      "date": "1955"
+    }
+  ]
 }
